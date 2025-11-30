@@ -1,0 +1,13 @@
+.container {
+  display: flex;
+}
+.img {
+  width: 22rem;
+  height: fit-content;
+}
+.textContainer {
+  padding: 2rem;
+}
+.textContainer p {
+  margin-left: 2rem;
+}

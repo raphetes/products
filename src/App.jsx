@@ -1,31 +1,27 @@
 import React from "react";
-import Buttons from "./Buttons";
+import { BrowserRouter, Routes, Route, NavLink } from "react-router-dom";
+import Header from "./Header";
+import Produtos from "./Produtos";
+import Contato from "./Contato";
+import "./App.css";
+import Produto from "./Produto";
+import N404 from "./N404";
+import Head from "./Head";
+import Footer from "./Footer";
 
 const App = () => {
-  const [data, setData] = React.useState(null);
-  const [loading, setLoading] = React.useState(null)
-
-  async function fetchar(url) {
-    setLoading(true)
-    const response = await fetch(url);
-    const json = await response.json();
-    setData(json);
-    setLoading(false)
-  }
-
   return (
-    <div>
-      <Buttons fetchar={fetchar}/>
-
-
-      {loading && 'Loading items...'}
-      {!loading && data && (
-        <div>
-          <h1>{data.id}</h1>
-          <p>Preço: {data.preco}</p>
-          <img src={data.fotos[0].src} alt={data.id} />
-        </div>
-      )}
+    <div className="App">
+      <BrowserRouter>
+        <Header />
+        <Routes>
+          <Route path="" element={<Produtos />}></Route>
+          <Route path="contato" element={<Contato />}></Route>
+          <Route path="produtos/:id" element={<Produto />}></Route>
+          <Route path="*" element={<N404 />}></Route>
+        </Routes>
+        <Footer />
+      </BrowserRouter>
     </div>
   );
 };

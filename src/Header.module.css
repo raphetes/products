@@ -1,0 +1,12 @@
+.nav {
+  display: flex;
+  gap: 1rem;
+	margin: 2rem 0;
+}
+.navLink {
+  text-decoration: none;
+	color: #12121a;
+	background: #12afaf;
+	padding: .8rem;
+	border-radius: 4px;
+}

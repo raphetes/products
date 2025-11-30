@@ -1,0 +1,15 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.container img {
+  border-radius: 6px;
+}
+.itemWrapper {
+  text-transform: none;
+  text-decoration: none;
+}
+.titleItem {
+  color: #333;
+}

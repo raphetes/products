@@ -1,0 +1,23 @@
+.container {
+	display: flex;
+	gap: 2rem;
+}
+.imgProduto {
+	border-radius: 8px;
+	max-width: 24rem;
+}
+
+.containerText {
+	margin-top: 3rem;
+	display: block;
+}
+.price {
+	width: max-content;
+	padding: 8px;
+	border-radius: 8px;
+	background: #1fe;
+	margin: 1rem 0;
+}
+.description {
+	width: 18rem;
+}
